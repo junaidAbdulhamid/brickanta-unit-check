@@ -1,0 +1,7 @@
+[
+  {"line_id":"finish-panel","expected_unit":"m2","source_unit":"m²","quantity":"12.5"},
+  {"line_id":"sample-floor","expected_unit":"m2","source_unit":"ft2","quantity":"100"},
+  {"line_id":"sample-trim","expected_unit":"m","source_unit":"ft2","quantity":"18"},
+  {"line_id":"sample-fixtures","expected_unit":"ea","source_unit":null,"quantity":"6"},
+  {"line_id":"sample-strip","expected_unit":"m","source_unit":"cm","quantity":"240"}
+]

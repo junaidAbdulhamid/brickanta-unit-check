@@ -1,0 +1,50 @@
+{
+  "handoff": "REVIEW",
+  "ready": 3,
+  "review": 2,
+  "lines": [
+    {
+      "line_id": "finish-panel",
+      "expected_unit": "m2",
+      "source_unit": "m2",
+      "source_quantity": "12.5",
+      "status": "READY",
+      "reason": "direct_match",
+      "normalized_quantity": "12.5"
+    },
+    {
+      "line_id": "sample-floor",
+      "expected_unit": "m2",
+      "source_unit": "ft2",
+      "source_quantity": "100",
+      "status": "READY",
+      "reason": "exact_conversion",
+      "normalized_quantity": "9.290304"
+    },
+    {
+      "line_id": "sample-trim",
+      "expected_unit": "m",
+      "source_unit": "ft2",
+      "source_quantity": "18",
+      "status": "REVIEW",
+      "reason": "dimension_mismatch"
+    },
+    {
+      "line_id": "sample-fixtures",
+      "expected_unit": "ea",
+      "source_unit": null,
+      "source_quantity": "6",
+      "status": "REVIEW",
+      "reason": "missing_source_unit"
+    },
+    {
+      "line_id": "sample-strip",
+      "expected_unit": "m",
+      "source_unit": "cm",
+      "source_quantity": "240",
+      "status": "READY",
+      "reason": "exact_conversion",
+      "normalized_quantity": "2.4"
+    }
+  ]
+}
